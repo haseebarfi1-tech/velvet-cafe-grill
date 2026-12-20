@@ -1,0 +1,84 @@
+2026-12-20T08:22:31.145Z	Initializing build environment...
+2026-12-20T08:22:43.010Z	Success: Finished initializing build environment
+2026-12-20T08:22:43.845Z	Cloning repository...
+2026-12-20T08:22:45.137Z	No build output detected to cache. Skipping.
+2026-12-20T08:22:45.137Z	No dependencies detected to cache. Skipping.
+2026-12-20T08:22:45.140Z	Detected the following tools from environment: bun@1.4.4, nodejs@24.22.1
+2026-12-20T08:22:45.142Z	Installing project dependencies: bun install
+2026-12-20T08:22:45.265Z	bun install v1.4.4 (38afee6c8)
+2026-12-20T08:22:45.272Z	Resolving dependencies
+2026-12-20T08:22:46.336Z	Resolved, downloaded and extracted [508]
+2026-12-20T08:22:46.474Z	Saved lockfile
+2026-12-20T08:22:46.474Z	
+2026-12-20T08:22:46.475Z	+ @types/node@22.20.8 (v26.6.12 available)
+2026-12-20T08:22:46.475Z	+ autoprefixer@10.7.1
+2026-12-20T08:22:46.475Z	+ tailwindcss@4.3.5
+2026-12-20T08:22:46.475Z	+ typescript@5.8.3 (v7.1.2 available)
+2026-12-20T08:22:46.475Z	+ @tailwindcss/vite@4.3.5
+2026-12-20T08:22:46.475Z	+ @vitejs/plugin-react@5.2.0 (v6.3.1 available)
+2026-12-20T08:22:46.475Z	+ lucide-react@0.546.0 (v1.94.0 available)
+2026-12-20T08:22:46.475Z	+ motion@12.43.0 (v15.0.3 available)
+2026-12-20T08:22:46.475Z	+ react@19.3.1
+2026-12-20T08:22:46.475Z	+ react-dom@19.3.1
+2026-12-20T08:22:46.475Z	+ vite@6.4.6 (v8.4.4 available)
+2026-12-20T08:22:46.475Z	
+2026-12-20T08:22:46.475Z	90 packages installed [1237.00ms]
+2026-12-20T08:22:46.707Z	Executing user build command: npm run build
+2026-12-20T08:22:47.026Z	
+2026-12-20T08:22:47.026Z	> counter-pos@0.0.0 build
+2026-12-20T08:22:47.026Z	> vite build
+2026-12-20T08:22:47.026Z	
+2026-12-20T08:22:47.357Z	vite v6.4.6 building for production...
+2026-12-20T08:22:47.449Z	transforming...
+2026-12-20T08:22:49.749Z	✓ 1684 modules transformed.
+2026-12-20T08:22:50.012Z	rendering chunks...
+2026-12-20T08:22:50.020Z	computing gzip size...
+2026-12-20T08:22:50.040Z	dist/index.html                   1.54 kB │ gzip:  0.74 kB
+2026-12-20T08:22:50.041Z	dist/assets/index-D72Ncd98.css   62.98 kB │ gzip: 12.19 kB
+2026-12-20T08:22:50.042Z	dist/assets/index-B6PAf6vM.js   286.90 kB │ gzip: 83.84 kB
+2026-12-20T08:22:50.043Z	✓ built in 2.65s
+2026-12-20T08:22:50.108Z	Success: Build command completed
+2026-12-20T08:22:50.350Z	Executing user deploy command: npx wrangler deploy
+2026-12-20T08:22:51.399Z	npm warn exec The following package was not found and will be installed: wrangler@4.176.0
+2026-12-20T08:23:00.944Z	npm warn deprecated node-domexception@1.0.0: Use your platform's native DOMException instead
+2026-12-20T08:23:05.871Z	
+2026-12-20T08:23:05.871Z	 ⛅️ wrangler 4.176.0
+2026-12-20T08:23:05.871Z	────────────────────
+2026-12-20T08:23:06.748Z	🌀 Building list of assets...
+2026-12-20T08:23:06.749Z	✨ Read 19 files from the assets directory /opt/buildhome/repo/dist
+2026-12-20T08:23:06.797Z	🌀 Starting asset upload...
+2026-12-20T08:23:07.818Z	🌀 Found 14 new or modified static assets to upload. Proceeding with upload...
+2026-12-20T08:23:07.820Z	+ /index.html
+2026-12-20T08:23:07.820Z	+ /assets/aistudio/966320101_18109562480356870_9149928868879329920_n_d0eda7bb.jpg
+2026-12-20T08:23:07.820Z	+ /assets/aistudio/966321730_18109562441356870_7290736504613976081_n_3c589bb1.jpg
+2026-12-20T08:23:07.820Z	+ /assets/aistudio/966320370_18109562432356870_7556362815381980271_n__1__ac968349.jpg
+2026-12-20T08:23:07.820Z	+ /assets/aistudio/955675917_18109147118356870_3961074149394904893_n_6cfd9ca3.jpg
+2026-12-20T08:23:07.820Z	+ /assets/index-D72Ncd98.css
+2026-12-20T08:23:07.820Z	+ /assets/aistudio/966320409_18109562459356870_3788703041636357350_n_4d6c84d0.jpg
+2026-12-20T08:23:07.820Z	+ /assets/aistudio/966320727_18109562534356870_9090170773301717724_n_d1be0dbb.jpg
+2026-12-20T08:23:07.820Z	+ /assets/aistudio/958174112_18109354949356870_6753601185201784155_n_f3f9e1bf.jpg
+2026-12-20T08:23:07.820Z	+ /assets/aistudio/966320277_18109024421356870_6087179701396297144_n_40270035.jpg
+2026-12-20T08:23:07.820Z	+ /assets/aistudio/755949246_122103145179403096_3644677434955737789_n_844f363b.jpg
+2026-12-20T08:23:07.820Z	+ /assets/aistudio/966320485_18109562471356870_3756045369235795937_n_3126d559.jpg
+2026-12-20T08:23:07.822Z	+ /assets/aistudio/966320414_18109562450356870_2766072244392534292_n_9a0e50ec.jpg
+2026-12-20T08:23:07.822Z	+ /assets/index-B6PAf6vM.js
+2026-12-20T08:23:08.681Z	Uploaded 4 of 14 assets
+2026-12-20T08:23:08.873Z	Uploaded 9 of 14 assets
+2026-12-20T08:23:09.051Z	Uploaded 14 of 14 assets
+2026-12-20T08:23:09.051Z	✨ Success! Uploaded 14 files (2 already uploaded) (1.23 sec)
+2026-12-20T08:23:09.051Z	
+2026-12-20T08:23:09.060Z	Total Upload: 0.33 KiB / gzip: 0.24 KiB
+2026-12-20T08:23:09.187Z	
+2026-12-20T08:23:09.187Z	Cloudflare collects anonymous telemetry about your usage of Wrangler. Learn more at https://github.com/cloudflare/workers-sdk/tree/main/packages/wrangler/telemetry.md
+2026-12-20T08:23:09.188Z	
+2026-12-20T08:23:09.257Z	✘ [ERROR] A request to the Cloudflare API (/accounts/13c83976f9c437c311b9a5de6ab85bd9/workers/scripts/velvet-cafe-grill/versions) failed.
+2026-12-20T08:23:09.257Z	
+2026-12-20T08:23:09.257Z	  Invalid _redirects configuration:
+2026-12-20T08:23:09.258Z	  Line 1: Infinite loop detected in this rule. This would cause a redirect to strip `.html` or `/index` and end up triggering this rule again. [code: 100324]
+2026-12-20T08:23:09.258Z	
+2026-12-20T08:23:09.258Z	  
+2026-12-20T08:23:09.258Z	  If you think this is a bug, please open an issue at: https://github.com/cloudflare/workers-sdk/issues/new/choose
+2026-12-20T08:23:09.258Z	
+2026-12-20T08:23:09.258Z	
+2026-12-20T08:23:09.268Z	🪵  Logs were written to "/opt/buildhome/.config/.wrangler/logs/wrangler-2026-12-20_08-23-05_766.log"
+2026-12-20T08:23:09.337Z	Failed: error occurred while running deploy command
